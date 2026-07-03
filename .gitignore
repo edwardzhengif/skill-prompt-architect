@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+
+# Editor swap/temp files
+*.swp
+*~
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.iml
